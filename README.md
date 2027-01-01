@@ -203,14 +203,12 @@ Please don't put real phone numbers, emails or ID numbers in examples, issues or
 
 Issues and pull requests are welcome. Real scam examples are especially useful, with personal details removed.
 
-## Team
+## Developer
 
-**Team Cyber Phoenix**
 
-| Name | Role |
-|---|---|
-| Lohitaksha Raina | Team Leader |
-| Mohan Raut | Team Member |
+| Name | 
+|---|
+| Lohitaksha Raina | 
 
 ## License
 
