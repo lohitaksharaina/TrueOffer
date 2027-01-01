@@ -34,8 +34,6 @@ Fake jobs and internships cost students money, identity documents and trust, and
 
 Paste a posting and TrueOffer returns a risk level, the reasons behind it and what to do next. It was built for **PS 01: Intelligent Detection of Fraudulent Job & Internship Opportunities**.
 
-**Team:** Cyber Phoenix (Lohitaksha Raina (Team Leader), Mohan Raut)
-
 ## What it looks for
 
 | Warning sign | Example |
